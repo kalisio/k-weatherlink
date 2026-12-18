@@ -1,12 +1,20 @@
 # k-weatherlink
 
 [![Latest Release](https://img.shields.io/github/v/tag/kalisio/k-weatherlink?sort=semver&label=latest)](https://github.com/kalisio/k-weatherlink/releases)
-[![CI](https://github.com/kalisio/k-weatherlink/actions/workflows/main.yaml/badge.svg)](https://github.com/kalisio/k-weatherlink/actions/workflows/main.yaml)
-[![Quality Gate Status](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-k-weatherlink&metric=alert_status&token=sqb_0652a45b522deb182462b29d17031dedca1de12e)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-k-weatherlink)
-[![Maintainability Issues](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-k-weatherlink&metric=software_quality_maintainability_issues&token=sqb_0652a45b522deb182462b29d17031dedca1de12e)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-k-weatherlink)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A [Krawler](https://kalisio.github.io/krawler/) based service to download data from [WeatherLink V2 API](https://https://weatherlink.github.io/)
+
+
+> [!IMPORTANT]
+> This job has moved to the [`krawler-ekosystem`](https://github.com/kalisio/krawler-ekosystem) monorepo.
+>
+> Please use and follow the version maintained in [`packages/krawler-weatherlink`](https://github.com/kalisio/krawler-ekosystem/tree/master/packages/krawler-weatherlink) from now on.
+>
+> This repository is no longer maintained.
+
+
+<details> <summary>Legacy documentation</summary>
 
 The **k-weatherlink** jobs allow to scrape all sort of data from sensors connected to stations. The data are stored in a [MongoDB](https://www.mongodb.com/) database and more precisely in 2 collections:
 * the `observations` collection stores the observed data from the sensors, more information [here](https://weatherlink.github.io/v2-api/data-structure-types)
@@ -55,13 +63,19 @@ We personally use [Kargo](https://kalisio.github.io/kargo/) to deploy the servic
 
 Please refer to [contribution section](./CONTRIBUTING.md) for more details.
 
+</details>
+
 ## License
 
 Licensed under the [MIT license](LICENSE).
 
-Copyright (c) 2017-20xx [Kalisio](https://kalisio.com)
-
-[![Kalisio](https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-black-256x84.png)](https://kalisio.com)
+Copyright (c) 2017-present [Kalisio](https://kalisio.com)
 
 
-
+<a href="https://kalisio.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg">
+    <img alt="Kalisio" src="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg" height="96">
+  </picture>
+</a>
